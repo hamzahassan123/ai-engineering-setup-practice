@@ -1,2 +1,2 @@
 def main() -> None:
-    print("Hello from ai-engineering-setup-practice!")
+    print("AI Engineering project setup complete!")
